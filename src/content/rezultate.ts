@@ -1,6 +1,6 @@
 import type { Lang } from "@/config/site";
 
-// The latest real test runs (spec §11), copied from docs/rezultate/2026-11-26/rezumat.md. Every cell is in both languages.
+// The latest real test runs (spec §11), copied from docs/rezultate/2026-11-29/rezumat.md. Every cell is in both languages.
 export interface ResultRow {
   tool: string;
   what: Record<Lang, string>;
@@ -14,10 +14,10 @@ export interface Results {
 }
 
 export const latestResults: Results | null = {
-  date: "2026-11-26",
+  date: "2026-11-29",
   where: {
-    ro: "rulare locală, înainte de publicare (wrangler pages dev); rezultatele de pe site-ul live le vor înlocui",
-    en: "local run, before deploy (wrangler pages dev); the live-site results will replace them",
+    ro: "Lighthouse pe site-ul live (ametist-demo.pages.dev); celelalte teste în GitHub Actions, la fiecare schimbare",
+    en: "Lighthouse on the live site (ametist-demo.pages.dev); the other tests in GitHub Actions, on every change",
   },
   rows: [
     {
@@ -29,6 +29,11 @@ export const latestResults: Results | null = {
       tool: "Lighthouse 13.6",
       what: { ro: "SEO", en: "SEO" },
       result: { ro: "66: pică doar is-crawlable (noindex, intenționat)", en: "66: only is-crawlable fails (noindex on purpose)" },
+    },
+    {
+      tool: "Formular (live)",
+      what: { ro: "o cerere reală trimisă de pe telefon, cu Turnstile", en: "one real request sent from a phone, with Turnstile" },
+      result: { ro: "a ajuns în inboxul de test Mailtrap", en: "arrived in the Mailtrap test inbox" },
     },
     {
       tool: "axe (Playwright)",

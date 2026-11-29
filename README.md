@@ -44,15 +44,27 @@ Spec and plan live in the quality-zone repo:
 
 The free Mailtrap sandbox accepts 1 email per 10 seconds and 50 a month, and keeps the last 10. That is why there is one email per request and no confirmation to the visitor (spec §7.4).
 
+## Live site and deploy
+
+- **Live:** https://ametist-demo.pages.dev (Cloudflare Pages project `ametist-demo`, first deployed 2026-11-29). Every page is `noindex`.
+- **Code and tests:** https://github.com/AndreiBanu1/qz-demo-cazinou, with CI on every push and the Playwright report at https://andreibanu1.github.io/qz-demo-cazinou/.
+- **Turnstile:** the widget "Salon Ametist demo" for `ametist-demo.pages.dev`, managed mode. Its public site key is `0x4AAAAAAGYlOYtgljRlK3uZ`.
+- **Secrets** (Pages secrets, never in the repo or in GitHub), each set once with `npx wrangler pages secret put <NAME> --project-name ametist-demo`: `TURNSTILE_SECRET`, `MAILTRAP_TOKEN`, `MAILTRAP_SANDBOX_ID`. A secret takes effect from the next deployment.
+- **Deploy:**
+
+  ```bash
+  VITE_TURNSTILE_SITE_KEY=0x4AAAAAAGYlOYtgljRlK3uZ npm run deploy
+  ```
+
 ## Not done yet (needs the owner)
 
-Nothing here has touched an account. The checklist is in `docs/preflight.md` §3:
+The checklist is in `docs/preflight.md` §3:
 
 1. the name check on termene.ro and ONRC
 2. the legal check (`docs/surse-legale.md`)
 3. whether to list a help service
-4. a Mailtrap account
-5. the GitHub repo, the Cloudflare Pages project `ametist-demo`, the Turnstile widget, the secrets, the deploy, and then the live Lighthouse run and one real request sent by a person
+
+The secrets are set, and one real request sent from a phone arrived in the Mailtrap sandbox on 2026-11-29.
 
 ## Results
 

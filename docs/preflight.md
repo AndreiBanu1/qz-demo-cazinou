@@ -27,7 +27,7 @@ The always-pass site key always returns the dummy token `XXXX.DUMMY.TOKEN.XXXX`.
 
 ## 3. The user's checklist before launch
 
-Nothing below has been done. Each item is the user's.
+Each item is the user's. Status on 2026-11-29: items 1 to 3 are still open; items 4 and 5 are done (see below).
 
 1. **Name check:** „Ametist” and „Salon Ametist” on termene.ro and ONRC.
 2. **Legal check** of spec §3 (sources in `docs/surse-legale.md`):
@@ -38,3 +38,10 @@ Nothing below has been done. Each item is the user's.
 3. **Help service:** whether „Joc responsabil” should list a specific, sourced help service (a national helpline). Today it links to onjn.gov.ro only.
 4. **Mailtrap:** create a free account and a sandbox; note the sandbox ID and an API token.
 5. **Outward steps** (spec §13): GitHub repo `AndreiBanu1/qz-demo-cazinou` (public) and Pages for the test report; Cloudflare Pages project `ametist-demo`; the Turnstile widget; the secrets `TURNSTILE_SECRET`, `MAILTRAP_TOKEN` and `MAILTRAP_SANDBOX_ID` (`MAIL_MODE=mailtrap` is already set for production and preview in `wrangler.toml`, which is the source of truth for the project's config, so it is not a dashboard variable); `npm run deploy`; then the live Lighthouse run and one real request by a person.
+
+### Done on 2026-11-29 (at the user's request)
+
+- GitHub: the public repo `AndreiBanu1/qz-demo-cazinou`, the site merged via PR #1, CI green, the Playwright report on GitHub Pages.
+- Cloudflare: the Pages project `ametist-demo`; the Turnstile widget "Salon Ametist demo" for `ametist-demo.pages.dev` (site key `0x4AAAAAAGYlOYtgljRlK3uZ`); the first deploy; the live Lighthouse run (`docs/rezultate/2026-11-29/`).
+- The user chose to publish before the name and legal checks.
+- The three secrets (two set by the user, the sandbox ID from the user's inbox), a redeploy, and one real request sent by the user from a phone, which arrived in the Mailtrap sandbox. Item 5 is done.
