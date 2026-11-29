@@ -38,7 +38,8 @@ Where: **https://ametist-demo.pages.dev**, deployed with `npm run deploy` (deplo
 | Playwright + axe | 31 passed, 1 skipped (the phone-menu test on the desktop viewport) |
 | Report | https://andreibanu1.github.io/qz-demo-cazinou/ |
 
-## Not done yet
+## The real request (2026-11-29)
 
-- The secrets `TURNSTILE_SECRET`, `MAILTRAP_TOKEN` and `MAILTRAP_SANDBOX_ID` (the owner sets them), then a redeploy.
-- One real request sent by a person from a phone, checked in the Mailtrap sandbox. An automated browser is not used for it: the live Turnstile check is meant to stop exactly that.
+- **Secrets:** the owner set `TURNSTILE_SECRET` and `MAILTRAP_TOKEN`; `MAILTRAP_SANDBOX_ID` was set from the sandbox's inbox ID. Then a redeploy (deployment `a29b5109`).
+- **Check without a person:** a request with a fake Turnstile token gets 403 `{"error":"turnstile"}`, and the function logs nothing, so the secret is in place and Cloudflare's check rejected the token.
+- **A person, from a phone:** the owner sent one request through the form on `/contact`. It passed the live Turnstile check and arrived in the Mailtrap sandbox (the owner checked the inbox).

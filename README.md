@@ -63,8 +63,8 @@ The checklist is in `docs/preflight.md` §3:
 1. the name check on termene.ro and ONRC
 2. the legal check (`docs/surse-legale.md`)
 3. whether to list a help service
-4. the three secrets above, then a redeploy
-5. one real request sent by a person from a phone, checked in the Mailtrap sandbox
+
+The secrets are set, and one real request sent from a phone arrived in the Mailtrap sandbox on 2026-11-29.
 
 ## Results
 

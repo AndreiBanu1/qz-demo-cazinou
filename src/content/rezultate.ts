@@ -31,6 +31,11 @@ export const latestResults: Results | null = {
       result: { ro: "66: pică doar is-crawlable (noindex, intenționat)", en: "66: only is-crawlable fails (noindex on purpose)" },
     },
     {
+      tool: "Formular (live)",
+      what: { ro: "o cerere reală trimisă de pe telefon, cu Turnstile", en: "one real request sent from a phone, with Turnstile" },
+      result: { ro: "a ajuns în inboxul de test Mailtrap", en: "arrived in the Mailtrap test inbox" },
+    },
+    {
       tool: "axe (Playwright)",
       what: { ro: "22 de pagini, cu întrebarea despre vârstă deschisă și închisă", en: "22 pages, with the age question open and closed" },
       result: { ro: "0 probleme", en: "0 violations" },
