@@ -60,11 +60,10 @@ The free Mailtrap sandbox accepts 1 email per 10 seconds and 50 a month, and kee
 
 The checklist is in `docs/preflight.md` §3:
 
-1. the name check on termene.ro and ONRC
-2. the legal check (`docs/surse-legale.md`)
-3. whether to list a help service
+1. the legal check (`docs/surse-legale.md`)
+2. whether to list a help service
 
-The secrets are set, and one real request sent from a phone arrived in the Mailtrap sandbox on 2026-11-29.
+Done on 2026-11-29: the name check (the owner checked „Salon Ametist” on termene.ro and ONRC and found no clash), the secrets, and one real request sent from a phone, which arrived in the Mailtrap sandbox.
 
 ## Results
 

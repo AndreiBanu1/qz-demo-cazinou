@@ -27,9 +27,9 @@ The always-pass site key always returns the dummy token `XXXX.DUMMY.TOKEN.XXXX`.
 
 ## 3. The user's checklist before launch
 
-Each item is the user's. Status on 2026-11-29: items 1 to 3 are still open; items 4 and 5 are done (see below).
+Each item is the user's. Status on 2026-11-29: items 2 and 3 are still open; items 1, 4 and 5 are done (see below).
 
-1. **Name check:** „Ametist” and „Salon Ametist” on termene.ro and ONRC.
+1. **Name check:** „Ametist” and „Salon Ametist” on termene.ro and ONRC. **Done on 2026-11-29:** the user checked „Salon Ametist” on both and found no clash (recorded in quality-zone PR #9).
 2. **Legal check** of spec §3 (sources in `docs/surse-legale.md`):
    - OUG 77/2009 art. 21(3)(c): the word „cazinou” in descriptive copy on a demo that is not an operator
    - Norme HG 111/2016 art. 6(1): the licence placeholder instead of a licence number and the ONJN logo
